@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salgar Advocacia | Marco Antônio Salgar — Foz do Iguaçu, PR</title>
+  <meta name="description" content="Salgar Advocacia (OAB/PR 90.565). Atuação especializada na defesa de servidores públicos ativos, aposentados e vítimas de abusos bancários em Foz do Iguaçu e todo o Brasil." />
+  <link rel="icon" type="image/png" href="salgar%20-favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- HEADER / NAVIGATION -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Salgar Advocacia - Início">
+        <img src="logo%20salgar.png" alt="Salgar Advocacia" class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">INÍCIO</a></li>
+          <li><a href="#sobre" class="nav-link">SOBRE</a></li>
+          <li><a href="#atuacao" class="nav-link">ATUAÇÃO</a></li>
+          <li><a href="#avaliacoes" class="nav-link">AVALIAÇÕES</a></li>
+          <li><a href="#contato" class="nav-link">CONTATO</a></li>
+        </ul>
+      </nav>
+
+      <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Ol%C3%A1%2C%20gostaria%20de%20agendar%20uma%20consulta%20com%20a%20Salgar%20Advocacia."
+         target="_blank"
+         rel="noopener noreferrer"
+         class="header-cta">
+        FALE CONOSCO
+      </a>
+
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="inicio">
+    <div class="hero-backdrop" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="hero-title-wrap">
+          <span class="hero-accent-square" aria-hidden="true"></span>
+          <h1 class="hero-title">Defesa.<br />Compromisso.<br />Resultado</h1>
+        </div>
+
+        <p class="hero-subtitle">
+          Atuação jurídica especializada na defesa de <strong>servidores públicos ativos</strong>, <strong>aposentados</strong> e vítimas de <strong>abusos bancários</strong> em Foz do Iguaçu e todo o Brasil.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#atuacao" class="btn btn-outline-light">CONHEÇA NOSSA ATUAÇÃO</a>
+          <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Advogado%20Aposentados%2C%20Servidores%20P%C3%BAblicos%20e%20Abusos%20Banc%C3%A1rios"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-gradient">
+            AGENDAR ATENDIMENTO
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <span class="trust-label">REGISTRO PROFISSIONAL</span>
+            <span class="trust-value">OAB/PR 90.565</span>
+          </div>
+          <span class="trust-divider" aria-hidden="true"></span>
+          <div class="trust-item">
+            <span class="trust-label">AVALIAÇÃO NO GOOGLE</span>
+            <span class="trust-value">
+              <span class="stars" aria-hidden="true">★★★★★</span> 5,0 <small>(335 avaliações)</small>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-portrait-col">
+        <div class="hero-portrait-glow" aria-hidden="true"></div>
+        <img src="salgar%20-%20sem%20fundo-plano%20americano%20.png"
+             alt="Dr. Marco Antônio Salgar — Advogado titular da Salgar Advocacia"
+             class="hero-portrait" />
+        <div class="portrait-caption">
+          <strong>Dr. Marco Antônio Salgar</strong>
+          <span>Advogado • OAB/PR 90.565</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 01: SOBRE NÓS -->
+  <section class="section-about" id="sobre">
+    <div class="container about-grid">
+      <div class="about-left reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-num">01</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">SOBRE NÓS</span>
+        </div>
+        <h2 class="section-heading">
+          Rigor técnico e dedicação exclusiva na garantia dos seus direitos.
+        </h2>
+        <p class="body-text">
+          Sediada em Foz do Iguaçu – PR, a <strong>Salgar Sociedade Individual de Advocacia</strong> é liderada pelo <strong>Dr. Marco Antônio Salgar (OAB/PR 90.565)</strong>. Nossa prática combina estratégia jurídica sólida, atendimento próximo e comunicação transparente em cada etapa do processo.
+        </p>
+        <p class="body-text">
+          Seja na defesa da carreira do servidor público, na proteção da aposentadoria ou na revisão de contratos bancários abusivos, atuamos com foco absoluto em segurança jurídica e resultados concretos.
+        </p>
+      </div>
+
+      <div class="about-right reveal">
+        <div class="feature-row">
+          <div class="icon-tile">
+            <!-- Scales / Balance Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+              <path d="M12 3v18" />
+              <path d="M5 7h14" />
+              <path d="M8 21h8" />
+              <path d="M5 7l-3 7h6l-3-7z" />
+              <path d="M19 7l-3 7h6l-3-7z" />
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <h3>ADVOCACIA ESPECIALIZADA</h3>
+            <p>
+              Atuação concentrada em demandas de servidores públicos, benefícios previdenciários e direito bancário, com domínio atualizado da jurisprudência dos tribunais.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-row">
+          <div class="icon-tile">
+            <!-- Courthouse / Shield Icon -->
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+              <path d="M3 10h18" />
+              <path d="M4 21h16" />
+              <path d="M6 10v8" />
+              <path d="M10 10v8" />
+              <path d="M14 10v8" />
+              <path d="M18 10v8" />
+              <path d="M12 3L3 8v2h18V8l-9-5z" />
+            </svg>
+          </div>
+          <div class="feature-copy">
+            <h3>ATENDIMENTO TRANSPARENTE E ÁGIL</h3>
+            <p>
+              Reconhecidos por mais de 330 clientes no Google pela clareza no esclarecimento de dúvidas, ética profissional e acompanhamento próximo do início ao fim.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 02: ÁREAS DE ATUAÇÃO (50/50 FULL-BLEED SPLIT) -->
+  <section class="split-section section-expertise" id="atuacao">
+    <!-- Left Column: Blue Gradient Architectural Panel -->
+    <div class="split-col expertise-left">
+      <div class="expertise-left-inner reveal">
+        <div class="eyebrow eyebrow-light">
+          <span class="eyebrow-num">02</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">ÁREAS DE ATUAÇÃO</span>
+        </div>
+
+        <h2 class="section-heading section-heading-light">
+          Experiência focada nas causas que protegem o seu patrimônio e o seu futuro.
+        </h2>
+
+        <div class="progress-list" id="progressList">
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>SERVIDORES PÚBLICOS</span>
+              <span class="progress-pct">96%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-target="96"></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>APOSENTADORIAS E DIREITO PREVIDENCIÁRIO</span>
+              <span class="progress-pct">94%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-target="94"></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>ABUSOS E REVISÕES BANCÁRIAS</span>
+              <span class="progress-pct">92%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-target="92"></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-meta">
+              <span>FAZENDA PÚBLICA E JUIZADOS ESPECIAIS</span>
+              <span class="progress-pct">95%</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" data-target="95"></div>
+            </div>
+          </div>
+        </div>
+
+        <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Ol%C3%A1%2C%20quero%20tirar%20uma%20d%C3%BAvida%20sobre%20meu%20caso."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-outline-white">
+          FALAR COM O ADVOGADO
+        </a>
+      </div>
+    </div>
+
+    <!-- Right Column: Pure White 2x2 Practice Areas -->
+    <div class="split-col expertise-right">
+      <div class="expertise-right-inner reveal">
+        <h3 class="lead-dark">
+          Soluções jurídicas sob medida para servidores, aposentados e clientes bancários.
+        </h3>
+        <p class="body-text">
+          Cada caso passa por análise documental minuciosa para definir a estratégia administrativa ou judicial mais eficiente.
+        </p>
+
+        <div class="practice-grid">
+          <article class="practice-card">
+            <div class="icon-tile icon-tile-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <div class="practice-body">
+              <h4>SERVIDORES PÚBLICOS</h4>
+              <p>Progressões, adicionais, licença-prêmio, processos administrativos e defesa funcional.</p>
+              <a href="#contato" class="practice-arrow" aria-label="Saiba mais sobre Servidores Públicos">→</a>
+            </div>
+          </article>
+
+          <article class="practice-card">
+            <div class="icon-tile icon-tile-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" />
+                <path d="M7 9h10M7 13h6" />
+              </svg>
+            </div>
+            <div class="practice-body">
+              <h4>APOSENTADOS E INSS</h4>
+              <p>Planejamento previdenciário, concessão, revisões de benefícios e pensões.</p>
+              <a href="#contato" class="practice-arrow" aria-label="Saiba mais sobre Aposentados e INSS">→</a>
+            </div>
+          </article>
+
+          <article class="practice-card">
+            <div class="icon-tile icon-tile-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M3 10h18M5 20h14M6 10v7M10 10v7M14 10v7M18 10v7M12 3l9 5v2H3V8l9-5z" />
+              </svg>
+            </div>
+            <div class="practice-body">
+              <h4>ABUSOS BANCÁRIOS</h4>
+              <p>Juros abusivos, descontos indevidos em consignados, RMC/RCC e fraudes financeiras.</p>
+              <a href="#contato" class="practice-arrow" aria-label="Saiba mais sobre Abusos Bancários">→</a>
+            </div>
+          </article>
+
+          <article class="practice-card">
+            <div class="icon-tile icon-tile-sm">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                <path d="M14 2H6v20h12V6l-4-4z" />
+                <path d="M14 2v4h4M9 13h6M9 17h4" />
+              </svg>
+            </div>
+            <div class="practice-body">
+              <h4>DIREITO ADMINISTRATIVO</h4>
+              <p>Ações contra a Fazenda Pública, concursos e atuação em Juizados Especiais.</p>
+              <a href="#contato" class="practice-arrow" aria-label="Saiba mais sobre Direito Administrativo">→</a>
+            </div>
+          </article>
+        </div>
+
+        <a href="#contato" class="btn btn-outline-brand">SOLICITAR ANÁLISE DO CASO</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 03: AVALIAÇÕES NO GOOGLE (LIGHT COOL GRAY #eff3f4) -->
+  <section class="section-reviews" id="avaliacoes">
+    <div class="container">
+      <div class="reviews-header reveal">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-num">03</span>
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span class="eyebrow-text">AVALIAÇÕES VERIFICADAS</span>
+          </div>
+          <h2 class="section-heading">A confiança de quem já foi atendido.</h2>
+        </div>
+
+        <div class="google-score-box">
+          <div class="score-number">5,0</div>
+          <div class="score-meta">
+            <div class="score-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <span><strong>335 avaliações</strong> no Google</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews-viewport reveal">
+        <div class="reviews-track" id="reviewsTrack">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Super bom, indico a todos, profissionais responsáveis e muito educados, trabalho excelente, estão sempre prontos pra tirar dúvidas e ajudar. Sempre temos as causas ganhas pelo ótimo trabalho que eles fazem.”
+            </p>
+            <div class="review-author">
+              <strong>Ivonete de Oliveira</strong>
+              <span>Avaliação no Google • Recente</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Excelente profissional, atencioso, tirou todas as dúvidas com muita clareza e segurança durante todo o atendimento.”
+            </p>
+            <div class="review-author">
+              <strong>Rosecler Nery</strong>
+              <span>Local Guide • Avaliação no Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Ótimos profissionais, recomendo. Sempre bem atencioso, muito competente e sanando dúvidas rapidamente.”
+            </p>
+            <div class="review-author">
+              <strong>Luiz Dallagnol</strong>
+              <span>Avaliação no Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Muito bom o atendimento! Equipe maravilhosa, ética e comprometida com o cliente. Super indico!”
+            </p>
+            <div class="review-author">
+              <strong>Melissa Angela Correa dos Santos</strong>
+              <span>Avaliação no Google</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">
+              “Muito boa, equipe maravilhosa, advogado muito capacitado mesmo! Transparência e eficiência do início ao fim.”
+            </p>
+            <div class="review-author">
+              <strong>Angela Inez Raycik Teodoro</strong>
+              <span>Avaliação no Google</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="reviews-controls">
+        <div class="review-tags" aria-label="Destaques citados pelos clientes">
+          <span>Equipe competente</span>
+          <span>Transparência</span>
+          <span>Agilidade</span>
+          <span>Esclarecimento de dúvidas</span>
+        </div>
+        <div class="slider-buttons">
+          <button type="button" class="slider-btn" id="prevReview" aria-label="Avaliação anterior">←</button>
+          <button type="button" class="slider-btn" id="nextReview" aria-label="Próxima avaliação">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 04: NOSSO COMPROMISSO (50/50 SPLIT: WHITE LEFT / PHOTO RIGHT + SEAM BADGE) -->
+  <section class="split-section section-editorial section-commitment">
+    <div class="split-col editorial-text-col editorial-align-right">
+      <div class="editorial-inner reveal">
+        <div class="eyebrow eyebrow-right">
+          <span class="eyebrow-num">04</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">NOSSO COMPROMISSO</span>
+        </div>
+        <h2 class="section-heading">
+          É nosso dever encontrar soluções seguras produzindo os melhores resultados.
+        </h2>
+        <p class="body-text">
+          Atendimento presencial em Foz do Iguaçu com estrutura acessível e atendimento digital ágil para clientes em todo o Paraná e no Brasil.
+        </p>
+        <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20atendimento%20com%20a%20Salgar%20Advocacia."
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-outline-brand">
+          SOLICITAR ATENDIMENTO
+        </a>
+      </div>
+    </div>
+
+    <div class="split-col editorial-media-col">
+      <div class="seam-badge seam-badge-left" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M3 10h18" />
+          <path d="M4 21h16" />
+          <path d="M6 10v8M10 10v8M14 10v8M18 10v8" />
+          <path d="M12 3L3 8v2h18V8l-9-5z" />
+        </svg>
+      </div>
+      <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1400&q=85"
+           alt="Mesa de advocacia da Salgar Advocacia com volumes jurídicos e documentos"
+           class="editorial-photo" />
+    </div>
+  </section>
+
+  <!-- SECTION 05: ÉTICA E RESULTADO (50/50 CHECKERBOARD: PHOTO LEFT / WHITE RIGHT + SEAM BADGE) -->
+  <section class="split-section section-editorial section-service">
+    <div class="split-col editorial-media-col">
+      <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1400&q=85"
+           alt="Aperto de mãos simbolizando parceria e confiança jurídica"
+           class="editorial-photo" />
+    </div>
+
+    <div class="split-col editorial-text-col editorial-align-left">
+      <div class="seam-badge seam-badge-left" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <path d="M4 19h16" />
+          <path d="M6 15l4-4 3 3 5-6" />
+          <path d="M15 8h3v3" />
+        </svg>
+      </div>
+      <div class="editorial-inner reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-num">05</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">ÉTICA E RESULTADO</span>
+        </div>
+        <h2 class="section-heading">
+          Na Salgar Advocacia, somos movidos pela visão compartilhada de justiça e resultado.
+        </h2>
+        <p class="body-text">
+          Cada servidor público e aposentado merece respeito, informação clara e uma defesa técnica incansável diante de órgãos públicos e instituições financeiras.
+        </p>
+        <a href="#contato" class="btn btn-outline-brand">FALE COM NOSSA EQUIPE</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 06: CONTATO & LOCALIZAÇÃO (50/50 SPLIT: GRAYSCALE MAP LEFT / DETAILS RIGHT + SEAM BADGE) -->
+  <section class="split-section section-contact" id="contato">
+    <div class="split-col contact-map-col">
+      <div id="salgarMap" class="salgar-map" aria-label="Mapa da localização da Salgar Advocacia em Foz do Iguaçu - PR"></div>
+      <a href="https://maps.google.com/?q=Rua+Bartolomeu+de+Gusm%C3%A3o,+2033+-+Sl+01+-+Maracan%C3%A3,+Foz+do+Igua%C3%A7u+-+PR,+85852-110"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="map-floating-card">
+        <span class="map-pin-s">S</span>
+        <div>
+          <strong>Salgar Advocacia</strong>
+          <span>Abrir rotas no Google Maps →</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="split-col contact-info-col">
+      <div class="seam-badge seam-badge-left seam-badge-monogram" aria-hidden="true">
+        <span>S</span>
+      </div>
+
+      <div class="contact-inner reveal">
+        <div class="eyebrow">
+          <span class="eyebrow-num">06</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">CONTATO E LOCALIZAÇÃO</span>
+        </div>
+        <h2 class="section-heading">
+          Estamos prontos para analisar o seu caso com atenção.
+        </h2>
+
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="icon-tile icon-tile-xs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">TELEFONE:</span>
+              <a href="tel:+5545999910116" class="contact-value">(45) 99991-0116</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon-tile icon-tile-xs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">WHATSAPP:</span>
+              <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Advogado%20Aposentados%2C%20Servidores%20P%C3%BAblicos%20e%20Abusos%20Banc%C3%A1rios"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="contact-value">(45) 99949-7624</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon-tile icon-tile-xs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">ENDEREÇO:</span>
+              <span class="contact-value">Rua Bartolomeu de Gusmão, 2033 – Sl 01, Maracanã, Foz do Iguaçu – PR</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="icon-tile icon-tile-xs">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">HORÁRIO:</span>
+              <span class="contact-value">Seg–Sex: 08h às 18h<br />Sáb: 08h às 12h</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="quick-form" id="quickForm">
+          <div class="form-row">
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required />
+            <select id="assunto" name="assunto" required>
+              <option value="Servidor Público">Servidor Público</option>
+              <option value="Aposentadoria / INSS">Aposentadoria / INSS</option>
+              <option value="Abuso Bancário / Consignado">Abuso Bancário / Consignado</option>
+              <option value="Outro assunto jurídico">Outro assunto jurídico</option>
+            </select>
+          </div>
+          <textarea id="mensagem" name="mensagem" rows="2" placeholder="Resuma brevemente sua dúvida para iniciar o atendimento pelo WhatsApp..." required></textarea>
+          <button type="submit" class="btn btn-gradient btn-full">INICIAR ATENDIMENTO VIA WHATSAPP</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <img src="logo%20salgar.png" alt="Salgar Advocacia" class="footer-logo" />
+        <p class="footer-tagline">Servidores Públicos • Aposentados • Abusos Bancários</p>
+
+        <ul class="footer-contact-list">
+          <li>Rua Bartolomeu de Gusmão, 2033 – Sl 01<br />Maracanã, Foz do Iguaçu – PR • 85852-110</li>
+          <li>Tel.: <a href="tel:+5545999910116">(45) 99991-0116</a></li>
+          <li>CNPJ: 43.538.496/0001-64 • OAB/PR 90.565</li>
+        </ul>
+
+        <div class="footer-social">
+          <span>Siga-nos:</span>
+          <div class="social-squares">
+            <a href="https://www.instagram.com/salgar.advocacia/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Salgar Advocacia">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Advogado%20Aposentados%2C%20Servidores%20P%C3%BAblicos%20e%20Abusos%20Banc%C3%A1rios" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Salgar Advocacia">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg>
+            </a>
+            <a href="https://maps.google.com/?q=Marco+Salgar+Advogado+Foz+do+Iguacu" target="_blank" rel="noopener noreferrer" aria-label="Google Maps Salgar Advocacia">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">ATUAÇÃO</h4>
+        <ul class="footer-links">
+          <li><a href="#atuacao">Servidores Públicos</a></li>
+          <li><a href="#atuacao">Aposentados e INSS</a></li>
+          <li><a href="#atuacao">Abusos Bancários</a></li>
+          <li><a href="#atuacao">Direito Administrativo</a></li>
+          <li><a href="#atuacao">Juizados Especiais</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">NAVEGAÇÃO</h4>
+        <ul class="footer-links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#sobre">Sobre o Escritório</a></li>
+          <li><a href="#atuacao">Áreas de Atuação</a></li>
+          <li><a href="#avaliacoes">Avaliações no Google</a></li>
+          <li><a href="#contato">Contato e Localização</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">ATENDIMENTO DIRETO</h4>
+        <a href="tel:+5545999910116" class="footer-phone-box">
+          <span class="footer-phone-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+            </svg>
+          </span>
+          <span class="footer-phone-number">(45) 99991-0116</span>
+        </a>
+
+        <p class="footer-disclaimer">
+          Escritório com estacionamento e banheiro acessíveis. Informações de caráter exclusivamente institucional, em conformidade com o Provimento nº 205/2021 da OAB.
+        </p>
+
+        <p class="footer-copy">
+          © <span id="currentYear">2026</span> Salgar Sociedade Individual de Advocacia. Todos os direitos reservados.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP SQUARE BUTTON -->
+  <a href="https://api.whatsapp.com/send?phone=5545999497624&text=Advogado%20Aposentados%2C%20Servidores%20P%C3%BAblicos%20e%20Abusos%20Banc%C3%A1rios"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="whatsapp-float"
+     aria-label="Falar pelo WhatsApp com a Salgar Advocacia">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+    </svg>
+  </a>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
